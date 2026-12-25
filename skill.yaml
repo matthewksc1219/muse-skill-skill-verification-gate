@@ -1,0 +1,5 @@
+name: skill_verification_gate
+title: 技能獨立驗證閘 Skill Verification Gate
+description: 新增或修改 Skill、記憶規則同自動化流程前，先做共存檢查，再由非作者獨立驗證，逐項批准先落地。
+category: Quality
+include_in_prompt: true
